@@ -15,7 +15,7 @@ import (
 
 func main() {
 	params := url.Values{}
-	params.Set("query", "https://kotaku.com/queens-domain-has-the-worst-mimic-monster-ive-ever-seen-in-a-video-game-2001004200")
+	params.Set("query", "https://kotaku.com/2026-was-an-abysmal-year-for-cozy-gaming-2001012324")
 
 	req, _ := http.NewRequest("GET", "https://api.piloterr.com/v2/kotaku/article?"+params.Encode(), nil)
 	req.Header.Set("x-api-key", os.Getenv("PILOTERR_API_KEY"))

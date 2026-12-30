@@ -3,7 +3,7 @@
 // Usage: PILOTERR_API_KEY=your-key php article.php
 
 $params = http_build_query([
-    'query' => 'https://kotaku.com/queens-domain-has-the-worst-mimic-monster-ive-ever-seen-in-a-video-game-2001004200',
+    'query' => 'https://kotaku.com/2026-was-an-abysmal-year-for-cozy-gaming-2001012324',
 ]);
 
 $ch = curl_init('https://api.piloterr.com/v2/kotaku/article?' . $params);

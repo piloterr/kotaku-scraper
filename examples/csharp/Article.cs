@@ -10,7 +10,7 @@ using var http = new HttpClient { Timeout = TimeSpan.FromSeconds(120) };
 http.DefaultRequestHeaders.Add("x-api-key", apiKey);
 
 var query =
-    "query=" + Uri.EscapeDataString("https://kotaku.com/queens-domain-has-the-worst-mimic-monster-ive-ever-seen-in-a-video-game-2001004200");
+    "query=" + Uri.EscapeDataString("https://kotaku.com/2026-was-an-abysmal-year-for-cozy-gaming-2001012324");
 
 var response = await http.GetAsync("https://api.piloterr.com/v2/kotaku/article?" + query);
 var body = await response.Content.ReadAsStringAsync();

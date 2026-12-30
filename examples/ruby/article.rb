@@ -5,7 +5,7 @@ require "net/http"
 require "uri"
 
 uri = URI("https://api.piloterr.com/v2/kotaku/article")
-uri.query = URI.encode_www_form('query' => 'https://kotaku.com/queens-domain-has-the-worst-mimic-monster-ive-ever-seen-in-a-video-game-2001004200')
+uri.query = URI.encode_www_form('query' => 'https://kotaku.com/2026-was-an-abysmal-year-for-cozy-gaming-2001012324')
 
 request = Net::HTTP::Get.new(uri)
 request["x-api-key"] = ENV.fetch("PILOTERR_API_KEY")
